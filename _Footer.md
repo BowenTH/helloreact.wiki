@@ -1,1 +1,1 @@
-* 这是footer，你能看到吗
+<center>光脚科技提供支持</center>
