@@ -1,1 +1,1 @@
-这个能删掉吗
+欢迎留言![logo](http://www.barefeet.cn/img/logo.png)
