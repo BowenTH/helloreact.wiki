@@ -1,4 +1,5 @@
 # TabNavigator 做顶部tab
+```javascript
 const MainScreenNavigator = TabNavigator({
   Recent: { screen: RecentChatsScreen,
     navigationOptions:({navigation})=>({
@@ -28,3 +29,4 @@ const myAndriod = StackNavigator(
 );
 
 AppRegistry.registerComponent('myAndriod', () => myAndriod);
+```
